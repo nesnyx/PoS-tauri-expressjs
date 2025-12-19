@@ -1,0 +1,29 @@
+@media print {
+
+    /* Sembunyikan semua UI kecuali area print */
+    body * {
+        visibility: hidden;
+    }
+
+    #print-area,
+    #print-area * {
+        visibility: visible;
+    }
+
+    #print-area {
+        position: absolute;
+        left: 0;
+        top: 0;
+        width: 100%;
+    }
+
+    .print-container {
+        width: 300px !important;
+        margin: 0 auto !important;
+        font-family: 'Courier New', monospace !important;
+    }
+}
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities
